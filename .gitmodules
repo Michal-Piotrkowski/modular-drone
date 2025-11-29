@@ -1,0 +1,9 @@
+[submodule "modular-drone-frontend"]
+	path = modular-drone-frontend
+	url = https://github.com/Michal-Piotrkowski/modular-drone-frontend.git
+[submodule "modular-drone-web-backend"]
+	path = modular-drone-web-backend
+	url = https://github.com/Michal-Piotrkowski/modular-drone-web-backend.git
+[submodule "modular-drone-hw-backend"]
+	path = modular-drone-hw-backend
+	url = https://github.com/Michal-Piotrkowski/modular-drone-hw-backend.git
